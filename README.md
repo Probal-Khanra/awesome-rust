@@ -368,6 +368,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 ### Embedded
 
 * [embassy-rs/embassy](https://github.com/embassy-rs/embassy) [[embassy](https://crates.io/crates/embassy)] - Next-generation async/await framework for embedded Rust with HALs for STM32, nRF, RP, ESP32, and more. Features embassy-time, embassy-net, embassy-usb, and low-power support. [![Build Status](https://github.com/embassy-rs/embassy/actions/workflows/ci.yml/badge.svg)](https://github.com/embassy-rs/embassy/actions)
+* [Fluxon](https://github.com/Probal-Khanra/Fluxon) - Lightweight native embedded systems IDE for ESP32, STM32, Arduino, and MicroPython built with Rust and Tauri.
 * [infinition/waveshare-watch-rs](https://github.com/infinition/waveshare-watch-rs) - 100% Rust `no_std` smartwatch firmware for Waveshare ESP32-S3-Touch-AMOLED-2.06. Features QSPI 80 MHz DMA display, Embassy async runtime, event-driven power management with Always-On Display.
 * [rmk](https://github.com/haobogu/rmk) - A feature-rich keyboard firmware.
 * [rtic-rs/rtic](https://github.com/rtic-rs/rtic) [[rtic](https://crates.io/crates/rtic)] - Real-Time Interrupt-driven Concurrency framework for building embedded real-time systems.
